@@ -24,6 +24,9 @@ public class Attendancee{
 		System.out.println("classes Conducted: "+ classesConducted);
 		System.out.println("classes Attended:"+ classesAttended);
 		System.out.println("Attendance Percentage:"+ attendancePercentage+"%");
-	
-	}
+		
+        System.out.println("Attendance Status: " + status);
+        System.out.println("Date: " + date);
+        System.out.println("Message: Attendance Build Successful");
+    }
 }
